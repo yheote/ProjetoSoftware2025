@@ -1,0 +1,1 @@
+Este é o artefato inicial do projeto ProjetoSoftware2025, inserido para validar o processo de Gestão de Configuração e controle de versões, conforme os requisitos de Governança e ITIL.
